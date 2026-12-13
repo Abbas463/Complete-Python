@@ -1,2 +1,7 @@
-name = input("What's your name: ")
-print('Hello', name)
+# Single Comments
+
+"""
+Multi
+Line
+Comments
+"""
