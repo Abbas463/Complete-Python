@@ -1,7 +1,4 @@
-# Single Comments
+name = input("What's your name? ")
 
-"""
-Multi
-Line
-Comments
-"""
+print('Hello, ', end="")
+print(name)
