@@ -1,1 +1,2 @@
-print("Hello, \"Friend\"")
+name = input("Enter your name: ")
+print(f"Hello {name}")
