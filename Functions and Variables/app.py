@@ -1,4 +1,4 @@
 name = input("Enter your name: ")
-name = name.title()
+first, last = name.split()
 
-print(f"Hello {name}")
+print(f"Hello {first}")
