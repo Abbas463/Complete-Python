@@ -1,4 +1,4 @@
 name = input("Enter your name: ")
-name = name.rstrip()
+name = name.strip()
 
 print(f"Hello {name}")
