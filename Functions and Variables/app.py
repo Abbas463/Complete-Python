@@ -1,4 +1,4 @@
-name = input("Enter your name: ")
-first, last = name.split()
-
-print(f"Hello {first}")
+print(1 + 1)
+print(1 / 1)
+print(1 - 1)
+print(1 * 1)
