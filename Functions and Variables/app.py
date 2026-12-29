@@ -1,6 +1,4 @@
-x = float(input("What's x: "))
-y = float(input("What's y: "))
+def hello():
+    print('Hello, World')
 
-z = x/y
-
-print(f"{z:.2f}")
+hello()
